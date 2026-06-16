@@ -12,7 +12,7 @@ Un espacio para experimentar con control de versiones y colaboracion.
 - Instalar GitHub CLI
 - Conectar GitHub con la terminal
 - Crear mi primer repositorio
-- Abrir mi primer Pull Requets
+- Abrir mi primer Pull Request
 
 ## Proximos pasos
 
